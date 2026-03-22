@@ -1,0 +1,85 @@
+/* ═══════════════════════════════════════
+   ZOMATO CLONE — CSS VARIABLES
+   Centralized Theme Configuration
+═══════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+:root {
+  /* ── Typography ── */
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+
+  /* ── Spacing ── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* ── Border Radius ── */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* ── Brand ── */
+  --brand: #E84040;
+  --brand-light: #FF6B6B;
+  --brand-dark: #C73030;
+  --brand-muted: rgba(232, 64, 64, 0.1);
+}
+
+/* ── Light Mode ── */
+:root {
+  --bg-base: #FAFAF8;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F4F4F0;
+  --bg-input: #F7F7F5;
+  --border: #E8E8E4;
+  --border-focus: var(--brand);
+  --text-primary: #1A1A18;
+  --text-secondary: #5C5C58;
+  --text-tertiary: #9C9C98;
+  --text-on-brand: #FFFFFF;
+  --divider: #EFEFEB;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.04);
+}
+
+/* ── Dark Mode ── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-base: #111110;
+    --bg-surface: #1C1C1A;
+    --bg-subtle: #2A2A28;
+    --bg-input: #222220;
+    --border: #2E2E2C;
+    --border-focus: var(--brand-light);
+    --text-primary: #F0F0EC;
+    --text-secondary: #A0A09C;
+    --text-tertiary: #606060;
+    --text-on-brand: #FFFFFF;
+    --divider: #242422;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+  }
+}
